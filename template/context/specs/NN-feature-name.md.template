@@ -1,0 +1,45 @@
+# Unit NN: Feature Name
+
+## Goal
+
+Describe the concrete result of this unit in 1-2 sentences.
+
+## Scope
+
+### In scope
+
+- TBD
+
+### Out of scope
+
+- TBD
+
+## Design
+
+Reference `context/ui-context.md` or `context/interface-context.md`.
+
+## Implementation
+
+- TBD
+
+## Integrations touched
+
+Reference services from `context/integrations.md`.
+
+- None / TBD
+
+## Dependencies
+
+- None / TBD
+
+## Verify when done
+
+- [ ] TBD
+- [ ] Typecheck passes
+- [ ] Tests pass
+- [ ] Build passes
+
+## Closeout updates
+
+- [ ] `context/progress-tracker.md` updated
+- [ ] `context/integrations.md` updated if any external service changed or was verified

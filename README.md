@@ -2,7 +2,7 @@
 
 A drop-in context system for AI coding agents.
 
-Based on JavaScript Mastery's Six-File Context Methodology, with one added file: `integrations.md` — a durable map of the external services, auth methods, env vars, endpoints, quotas, webhooks, and recovery steps your project depends on.
+Based on JavaScript Mastery's Six-File Context Methodology, with one added file: `integrations.md`, a durable map of the external services, auth methods, env vars, endpoints, quotas, webhooks, and recovery steps your project depends on.
 
 > The first six files describe the codebase. The seventh describes the world the codebase has to talk to.
 
@@ -40,7 +40,7 @@ For non-UI projects, rename `ui-context.md` to `interface-context.md` and docume
 
 The original six files describe the product and the codebase. Real projects also depend on things outside the repo: OAuth apps, email providers, analytics, databases, queues, payment processors, webhooks, FTP hosts, LLM APIs, CMSes, and deployment platforms.
 
-That information usually ends up scattered across env files, source code comments, dashboards, old tickets, and someone's head. When an AI coding agent needs to work with an external service, it rediscovers the same details every session — or hallucinates them.
+That information usually ends up scattered across env files, source code comments, dashboards, old tickets, and someone's head. When an AI coding agent needs to work with an external service, it rediscovers the same details every session, or hallucinates them.
 
 `integrations.md` gives those details one safe, durable home.
 
@@ -77,7 +77,7 @@ Use all seven when the project has auth, APIs, webhooks, databases, analytics, d
 
 ## Examples
 
-- [`examples/nextjs-saas/`](examples/nextjs-saas/) — a realistic SaaS-style context set with auth, database, email, analytics, deployment, and LLM integrations.
+- [`examples/nextjs-saas/`](examples/nextjs-saas/) is a realistic SaaS-style context set with auth, database, email, analytics, deployment, and LLM integrations.
 
 ## Credit
 

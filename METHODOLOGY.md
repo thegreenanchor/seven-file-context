@@ -28,8 +28,8 @@ project-root/
 
 AI-assisted projects tend to fail in two ways:
 
-1. **Vibe coding collapse** — the goal is vague, the agent guesses, and the codebase contradicts itself by week two.
-2. **Feature drift** — you return after a gap and the agent has no durable memory of architectural decisions, scope boundaries, or current state.
+1. **Vibe coding collapse:** the goal is vague, the agent guesses, and the codebase contradicts itself by week two.
+2. **Feature drift:** you return after a gap and the agent has no durable memory of architectural decisions, scope boundaries, or current state.
 
 A fixed set of files at a fixed path, read in a fixed order at the start of every session, reduces both failures.
 

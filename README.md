@@ -1,5 +1,23 @@
 # Seven-File Context
 
+![Seven-File Context Banner](assets/banner.jpg)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Stable-brightgreen.svg" alt="Status" />
+  <a href="https://github.com/thegreenanchor/seven-file-context/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome" />
+</p>
+
+<p align="center"><b>A durable, context scaffolding framework for AI coding agents.</b></p>
+
+<p align="center">
+  <a href="#install">Install</a> | 
+  <a href="#the-seven-files">The Seven Files</a> | 
+  <a href="#why-a-seventh-file">Why a Seventh File?</a> | 
+  <a href="#security-rule">Security Rules</a> | 
+  <a href="https://github.com/thegreenanchor/seven-file-context/blob/main/METHODOLOGY.md">Methodology</a>
+</p>
+
 A drop-in context system for AI coding agents.
 
 Based on JavaScript Mastery's Six-File Context Methodology, with one added file: `integrations.md`, a durable map of the external services, auth methods, env vars, endpoints, quotas, webhooks, and recovery steps your project depends on.

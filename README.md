@@ -1,6 +1,6 @@
 # Seven-File Context
 
-![Seven-File Context Banner](assets/seven-file-context-featured-2x.png)
+![Seven-File Context Banner](assets/seven-file-context-featured-v2.png)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Stable-brightgreen.svg" alt="Status" />
